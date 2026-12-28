@@ -8,9 +8,6 @@ The dashboard is designed to turn survey responses into an accessible visual sum
 
 ## Main Dashboard
 
-> **Add your main dashboard screenshot here.**  
-> Save the screenshot in the repository's `images` folder using the filename `Main Dashboard.png`.
-
 <img width="1322" height="745" alt="image" src="https://github.com/user-attachments/assets/8181aeb6-2753-498d-b894-e6b7c17ba1c3" />
 
 *Figure 1: Main Power BI dashboard.*
