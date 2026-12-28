@@ -11,7 +11,7 @@ The dashboard is designed to turn survey responses into an accessible visual sum
 > **Add your main dashboard screenshot here.**  
 > Save the screenshot in the repository's `images` folder using the filename `Main Dashboard.png`.
 
-![Data Professional Survey Breakdown - Main Dashboard](images/Main%20Dashboard.png)
+<img width="1322" height="745" alt="image" src="https://github.com/user-attachments/assets/8181aeb6-2753-498d-b894-e6b7c17ba1c3" />
 
 *Figure 1: Main Power BI dashboard.*
 
@@ -88,9 +88,7 @@ Data-Professional-Survey-Breakdown/
 ├── Data Professional Survey Breakdown.pbix
 ├── Power BI - Final Project.xlsx
 ├── README.md
-│
-└── images/
-    └── Main Dashboard.png
+└── Final Dashboard.png
 ```
 
 ## How to View the Project
